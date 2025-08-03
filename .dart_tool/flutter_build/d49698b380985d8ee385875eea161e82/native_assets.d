@@ -1,0 +1,1 @@
+ D:\\Pixel\\New\ folder\\Bolver-Mobile-App\\.dart_tool\\flutter_build\\d49698b380985d8ee385875eea161e82\\native_assets.yaml: 
