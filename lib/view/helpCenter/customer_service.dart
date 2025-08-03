@@ -46,8 +46,7 @@ class CustomerServiceScreen extends StatelessWidget {
         surfaceTintColor: AppColors.whiteColor,
         automaticallyImplyLeading: false,
         backgroundColor: AppColors.whiteColor,
-        title: Row(
-          mainAxisAlignment: MainAxisAlignment.center,
+        title: Row(          mainAxisAlignment: MainAxisAlignment.center,
           children: [
             Expanded(
               child: Text(
